@@ -1,0 +1,369 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timetable | EduSphere</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<div class="portal-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="portal-logo">
+            <div class="logo-icon">🎓</div>
+            <h2>EduSphere</h2>
+        </div>
+
+        <p class="sidebar-label">MAIN MENU</p>
+
+        <nav class="sidebar-nav">
+
+            <a href="index.html" class="sidebar-link">
+                <span class="nav-icon">⌂</span>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="academics.html" class="sidebar-link">
+                <span class="nav-icon">📚</span>
+                <span>Academics</span>
+            </a>
+
+            <a href="timetable.html" class="sidebar-link active">
+                <span class="nav-icon">🗓</span>
+                <span>Timetable</span>
+            </a>
+
+            <a href="assignments.html" class="sidebar-link">
+                <span class="nav-icon">📝</span>
+                <span>Assignments</span>
+            </a>
+
+            <a href="attendance.html" class="sidebar-link">
+                <span class="nav-icon">📊</span>
+                <span>Attendance</span>
+            </a>
+
+            <a href="results.html" class="sidebar-link">
+                <span class="nav-icon">🏆</span>
+                <span>Results</span>
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <div class="sidebar-help-card">
+                <h4>Need assistance?</h4>
+                <p>Have questions regarding your academics? Contact support.</p>
+                <a href="#">Get Help →</a>
+            </div>
+
+            <div class="sidebar-profile">
+                <div class="profile-avatar">S</div>
+                <div class="profile-info">
+                    <h4>Student Name</h4>
+                    <p>Student Account</p>
+                </div>
+            </div>
+
+        </div>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <div class="breadcrumb">
+                Student Portal / <span>Timetable</span>
+            </div>
+
+            <div class="topbar-right">
+
+                <div class="portal-search">
+                    <span>🔍</span>
+                    <input type="text" placeholder="Search timetable...">
+                </div>
+
+                <button class="topbar-icon" id="notificationBtn">
+                    🔔
+                </button>
+
+                <span class="topbar-date" id="currentDate"></span>
+
+            </div>
+
+        </header>
+
+        <!-- HEADER -->
+        <section class="academics-header">
+
+            <h1>Class Timetable 🗓</h1>
+
+            <p>
+                Organize your week, manage class timings and
+                stay prepared for every lecture.
+            </p>
+
+        </section>
+
+        <!-- TIMETABLE HERO -->
+        <section class="academics-hero">
+
+            <div class="academics-hero-content">
+
+                <h2>Your Week, Organized!</h2>
+
+                <p>
+                    Stay on track with your daily classes, plan your
+                    study time and make the most of your academic week.
+                </p>
+
+                <span class="academics-hero-tag">
+                    ⏰ Weekly Class Schedule
+                </span>
+
+            </div>
+
+            <div class="academics-hero-art">
+                🗓️
+            </div>
+
+        </section>
+
+        <!-- SUMMARY -->
+        <section class="academics-summary">
+
+            <div class="academics-summary-card">
+
+                <div class="academics-summary-icon academics-icon-blue">
+                    📚
+                </div>
+
+                <h3>06</h3>
+
+                <p>Weekly Subjects</p>
+
+            </div>
+
+            <div class="academics-summary-card">
+
+                <div class="academics-summary-icon academics-icon-green">
+                    ⏰
+                </div>
+
+                <h3>24</h3>
+
+                <p>Weekly Class Hours</p>
+
+            </div>
+
+            <div class="academics-summary-card">
+
+                <div class="academics-summary-icon academics-icon-orange">
+                    ☕
+                </div>
+
+                <h3>02</h3>
+
+                <p>Daily Break Slots</p>
+
+            </div>
+
+        </section>
+
+        <!-- WEEKLY SCHEDULE -->
+        <section class="timetable-panel">
+
+            <div class="timetable-heading">
+
+                <div>
+                    <h2>Weekly Schedule</h2>
+                    <p>Monday to Saturday</p>
+                </div>
+
+                <span class="timetable-label">
+                    📅 Semester Schedule
+                </span>
+
+            </div>
+
+            <div class="timetable-table-wrapper">
+
+                <table class="timetable-table">
+
+                    <thead>
+                        <tr>
+                            <th>Time</th>
+                            <th>Monday</th>
+                            <th>Tuesday</th>
+                            <th>Wednesday</th>
+                            <th>Thursday</th>
+                            <th>Friday</th>
+                            <th>Saturday</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td class="time-cell">09:00 - 10:00</td>
+                            <td><div class="schedule-cell schedule-blue">Programming</div></td>
+                            <td><div class="schedule-cell schedule-green">Mathematics</div></td>
+                            <td><div class="schedule-cell schedule-purple">Physics</div></td>
+                            <td><div class="schedule-cell schedule-blue">Programming</div></td>
+                            <td><div class="schedule-cell schedule-orange">Electrical</div></td>
+                            <td><div class="schedule-cell schedule-green">Mathematics</div></td>
+                        </tr>
+
+                        <tr>
+                            <td class="time-cell">10:00 - 11:00</td>
+                            <td><div class="schedule-cell schedule-orange">Electrical</div></td>
+                            <td><div class="schedule-cell schedule-blue">Programming</div></td>
+                            <td><div class="schedule-cell schedule-green">Mathematics</div></td>
+                            <td><div class="schedule-cell schedule-purple">Physics</div></td>
+                            <td><div class="schedule-cell schedule-blue">Programming</div></td>
+                            <td><div class="schedule-cell schedule-cyan">Communication</div></td>
+                        </tr>
+
+                        <tr class="break-row">
+                            <td class="time-cell">11:00 - 11:30</td>
+                            <td colspan="6">☕ Morning Break</td>
+                        </tr>
+
+                        <tr>
+                            <td class="time-cell">11:30 - 12:30</td>
+                            <td><div class="schedule-cell schedule-purple">Physics</div></td>
+                            <td><div class="schedule-cell schedule-cyan">Communication</div></td>
+                            <td><div class="schedule-cell schedule-blue">Programming</div></td>
+                            <td><div class="schedule-cell schedule-green">Mathematics</div></td>
+                            <td><div class="schedule-cell schedule-purple">Physics</div></td>
+                            <td><div class="schedule-cell schedule-orange">Electrical</div></td>
+                        </tr>
+
+                        <tr>
+                            <td class="time-cell">12:30 - 01:30</td>
+                            <td><div class="schedule-cell schedule-cyan">Communication</div></td>
+                            <td><div class="schedule-cell schedule-orange">Electrical</div></td>
+                            <td><div class="schedule-cell schedule-cyan">Communication</div></td>
+                            <td><div class="schedule-cell schedule-blue">Programming</div></td>
+                            <td><div class="schedule-cell schedule-green">Mathematics</div></td>
+                            <td><div class="schedule-cell schedule-purple">Physics</div></td>
+                        </tr>
+
+                        <tr class="break-row">
+                            <td class="time-cell">01:30 - 02:15</td>
+                            <td colspan="6">🍱 Lunch Break</td>
+                        </tr>
+
+                        <tr>
+                            <td class="time-cell">02:15 - 03:15</td>
+                            <td><div class="schedule-cell schedule-green">Mathematics</div></td>
+                            <td><div class="schedule-cell schedule-purple">Physics</div></td>
+                            <td><div class="schedule-cell schedule-orange">Electrical</div></td>
+                            <td><div class="schedule-cell schedule-cyan">Communication</div></td>
+                            <td><div class="schedule-cell schedule-cyan">Communication</div></td>
+                            <td><div class="schedule-cell schedule-blue">Programming</div></td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <!-- TODAY'S CLASSES -->
+        <section class="dashboard-panel timetable-today-panel">
+
+            <div class="panel-heading">
+                <h3>📌 Class Details</h3>
+            </div>
+
+            <div class="timetable-details-grid">
+
+                <div class="timetable-detail-card">
+                    <div class="timetable-detail-icon schedule-blue-bg">
+                        💻
+                    </div>
+                    <div>
+                        <h4>Programming Fundamentals</h4>
+                        <p>Room 204 · 1 Hour</p>
+                    </div>
+                </div>
+
+                <div class="timetable-detail-card">
+                    <div class="timetable-detail-icon schedule-green-bg">
+                        📐
+                    </div>
+                    <div>
+                        <h4>Engineering Mathematics</h4>
+                        <p>Room 108 · 1 Hour</p>
+                    </div>
+                </div>
+
+                <div class="timetable-detail-card">
+                    <div class="timetable-detail-icon schedule-purple-bg">
+                        🔬
+                    </div>
+                    <div>
+                        <h4>Applied Physics</h4>
+                        <p>Room 302 · 1 Hour</p>
+                    </div>
+                </div>
+
+                <div class="timetable-detail-card">
+                    <div class="timetable-detail-icon schedule-orange-bg">
+                        ⚡
+                    </div>
+                    <div>
+                        <h4>Electrical Engineering</h4>
+                        <p>Room 210 · 1 Hour</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- REMINDER -->
+        <section class="academic-notice">
+
+            <div class="academic-notice-icon">
+                📢
+            </div>
+
+            <div class="academic-notice-content">
+
+                <h3>Schedule Reminder</h3>
+
+                <p>
+                    Please arrive on time, carry the required study
+                    materials and regularly check for timetable
+                    updates or classroom changes.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="portal-footer">
+            © 2026 EduSphere Student Portal. Learn. Progress. Succeed.
+        </footer>
+
+    </main>
+
+</div>
+
+</body>
+</html>

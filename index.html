@@ -1,0 +1,578 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academics | EduSphere</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<div class="portal-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="portal-logo">
+            <div class="logo-icon">🎓</div>
+            <h2>EduSphere</h2>
+        </div>
+
+        <p class="sidebar-label">MAIN MENU</p>
+
+        <nav class="sidebar-nav">
+
+            <a href="index.html" class="sidebar-link">
+                <span class="nav-icon">⌂</span>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="academics.html" class="sidebar-link active">
+                <span class="nav-icon">📚</span>
+                <span>Academics</span>
+            </a>
+
+            <a href="timetable.html" class="sidebar-link">
+                <span class="nav-icon">🗓</span>
+                <span>Timetable</span>
+            </a>
+
+            <a href="assignments.html" class="sidebar-link">
+                <span class="nav-icon">📝</span>
+                <span>Assignments</span>
+            </a>
+
+            <a href="attendance.html" class="sidebar-link">
+                <span class="nav-icon">📊</span>
+                <span>Attendance</span>
+            </a>
+
+            <a href="results.html" class="sidebar-link">
+                <span class="nav-icon">🏆</span>
+                <span>Results</span>
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <div class="sidebar-help-card">
+                <h4>Need assistance?</h4>
+                <p>Have questions regarding your academics? Contact support.</p>
+                <a href="#">Get Help →</a>
+            </div>
+
+            <div class="sidebar-profile">
+                <div class="profile-avatar">S</div>
+                <div class="profile-info">
+                    <h4>Student Name</h4>
+                    <p>Student Account</p>
+                </div>
+            </div>
+
+        </div>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <div class="breadcrumb">
+                Student Portal / <span>Academics</span>
+            </div>
+
+            <div class="topbar-right">
+
+                <div class="portal-search">
+                    <span>🔍</span>
+                    <input type="text" placeholder="Search subjects...">
+                </div>
+
+                <button class="topbar-icon" id="notificationBtn">
+                    🔔
+                </button>
+
+                <span class="topbar-date" id="currentDate"></span>
+
+            </div>
+
+        </header>
+
+        <!-- PAGE HEADER -->
+        <section class="academics-header">
+
+            <h1>Academic Overview 📚</h1>
+
+            <p>
+                Explore your courses, track learning progress and
+                stay organized throughout your academic journey.
+            </p>
+
+        </section>
+
+        <!-- HERO -->
+        <section class="academics-hero">
+
+            <div class="academics-hero-content">
+
+                <h2>Your Learning Journey Starts Here</h2>
+
+                <p>
+                    Stay focused on your goals, explore your subjects,
+                    strengthen your knowledge and keep moving forward
+                    with every learning milestone.
+                </p>
+
+                <span class="academics-hero-tag">
+                    📖 Academic Session 2026–27
+                </span>
+
+            </div>
+
+            <div class="academics-hero-art">
+                📚
+            </div>
+
+        </section>
+
+        <!-- SUMMARY -->
+        <section class="academics-summary">
+
+            <div class="academics-summary-card">
+
+                <div class="academics-summary-icon academics-icon-blue">
+                    📚
+                </div>
+
+                <h3>06</h3>
+
+                <p>Total Enrolled Subjects</p>
+
+            </div>
+
+            <div class="academics-summary-card">
+
+                <div class="academics-summary-icon academics-icon-green">
+                    👨‍🏫
+                </div>
+
+                <h3>06</h3>
+
+                <p>Course Instructors</p>
+
+            </div>
+
+            <div class="academics-summary-card">
+
+                <div class="academics-summary-icon academics-icon-orange">
+                    📋
+                </div>
+
+                <h3>24</h3>
+
+                <p>Total Course Modules</p>
+
+            </div>
+
+        </section>
+
+        <!-- SUBJECTS -->
+        <section class="subjects-section">
+
+            <div class="subjects-section-heading">
+
+                <div>
+                    <h2>My Subjects</h2>
+                    <p>Explore your enrolled courses and progress.</p>
+                </div>
+
+            </div>
+
+            <div class="subjects-grid">
+
+                <!-- SUBJECT 1 -->
+                <div class="subject-card">
+
+                    <div class="subject-card-top">
+                        <div class="subject-icon subject-blue">
+                            💻
+                        </div>
+
+                        <span class="subject-code">CS101</span>
+                    </div>
+
+                    <h3>Programming Fundamentals</h3>
+
+                    <p class="subject-card-description">
+                        Learn programming basics, logical thinking,
+                        variables, operators, loops and problem-solving
+                        techniques.
+                    </p>
+
+                    <div class="subject-meta">
+
+                        <div class="subject-meta-item">
+                            <span>Instructor</span>
+                            <span>Faculty Member</span>
+                        </div>
+
+                        <div class="subject-meta-item">
+                            <span>Modules</span>
+                            <span>4 Modules</span>
+                        </div>
+
+                    </div>
+
+                    <div class="subject-progress-header">
+                        <span>Course Progress</span>
+                        <strong>75%</strong>
+                    </div>
+
+                    <div class="subject-progress-bar">
+                        <div class="subject-progress-fill"
+                             style="width:75%">
+                        </div>
+                    </div>
+
+                    <a href="#" class="subject-action">
+                        <span>Explore Course</span>
+                        <span class="action-arrow">→</span>
+                    </a>
+
+                </div>
+
+                <!-- SUBJECT 2 -->
+                <div class="subject-card">
+
+                    <div class="subject-card-top">
+                        <div class="subject-icon subject-green">
+                            📐
+                        </div>
+
+                        <span class="subject-code">MA102</span>
+                    </div>
+
+                    <h3>Engineering Mathematics</h3>
+
+                    <p class="subject-card-description">
+                        Study mathematical concepts, algebra, calculus,
+                        matrices and techniques used in engineering.
+                    </p>
+
+                    <div class="subject-meta">
+
+                        <div class="subject-meta-item">
+                            <span>Instructor</span>
+                            <span>Faculty Member</span>
+                        </div>
+
+                        <div class="subject-meta-item">
+                            <span>Modules</span>
+                            <span>4 Modules</span>
+                        </div>
+
+                    </div>
+
+                    <div class="subject-progress-header">
+                        <span>Course Progress</span>
+                        <strong>60%</strong>
+                    </div>
+
+                    <div class="subject-progress-bar">
+                        <div class="subject-progress-fill progress-green"
+                             style="width:60%">
+                        </div>
+                    </div>
+
+                    <a href="#" class="subject-action">
+                        <span>Explore Course</span>
+                        <span class="action-arrow">→</span>
+                    </a>
+
+                </div>
+
+                <!-- SUBJECT 3 -->
+                <div class="subject-card">
+
+                    <div class="subject-card-top">
+                        <div class="subject-icon subject-orange">
+                            ⚡
+                        </div>
+
+                        <span class="subject-code">EE103</span>
+                    </div>
+
+                    <h3>Electrical Engineering</h3>
+
+                    <p class="subject-card-description">
+                        Understand electrical circuits, fundamental
+                        components, current, voltage and circuit analysis.
+                    </p>
+
+                    <div class="subject-meta">
+
+                        <div class="subject-meta-item">
+                            <span>Instructor</span>
+                            <span>Faculty Member</span>
+                        </div>
+
+                        <div class="subject-meta-item">
+                            <span>Modules</span>
+                            <span>4 Modules</span>
+                        </div>
+
+                    </div>
+
+                    <div class="subject-progress-header">
+                        <span>Course Progress</span>
+                        <strong>45%</strong>
+                    </div>
+
+                    <div class="subject-progress-bar">
+                        <div class="subject-progress-fill progress-orange"
+                             style="width:45%">
+                        </div>
+                    </div>
+
+                    <a href="#" class="subject-action">
+                        <span>Explore Course</span>
+                        <span class="action-arrow">→</span>
+                    </a>
+
+                </div>
+
+                <!-- SUBJECT 4 -->
+                <div class="subject-card">
+
+                    <div class="subject-card-top">
+                        <div class="subject-icon subject-purple">
+                            🔬
+                        </div>
+
+                        <span class="subject-code">PH104</span>
+                    </div>
+
+                    <h3>Applied Physics</h3>
+
+                    <p class="subject-card-description">
+                        Explore fundamental physical principles,
+                        mechanics, optics and their practical applications.
+                    </p>
+
+                    <div class="subject-meta">
+
+                        <div class="subject-meta-item">
+                            <span>Instructor</span>
+                            <span>Faculty Member</span>
+                        </div>
+
+                        <div class="subject-meta-item">
+                            <span>Modules</span>
+                            <span>4 Modules</span>
+                        </div>
+
+                    </div>
+
+                    <div class="subject-progress-header">
+                        <span>Course Progress</span>
+                        <strong>80%</strong>
+                    </div>
+
+                    <div class="subject-progress-bar">
+                        <div class="subject-progress-fill progress-purple"
+                             style="width:80%">
+                        </div>
+                    </div>
+
+                    <a href="#" class="subject-action">
+                        <span>Explore Course</span>
+                        <span class="action-arrow">→</span>
+                    </a>
+
+                </div>
+
+                <!-- SUBJECT 5 -->
+                <div class="subject-card">
+
+                    <div class="subject-card-top">
+                        <div class="subject-icon subject-pink">
+                            🌐
+                        </div>
+
+                        <span class="subject-code">CS105</span>
+                    </div>
+
+                    <h3>Web Development</h3>
+
+                    <p class="subject-card-description">
+                        Learn HTML, CSS and JavaScript to build
+                        responsive, interactive and modern websites.
+                    </p>
+
+                    <div class="subject-meta">
+
+                        <div class="subject-meta-item">
+                            <span>Instructor</span>
+                            <span>Faculty Member</span>
+                        </div>
+
+                        <div class="subject-meta-item">
+                            <span>Modules</span>
+                            <span>4 Modules</span>
+                        </div>
+
+                    </div>
+
+                    <div class="subject-progress-header">
+                        <span>Course Progress</span>
+                        <strong>55%</strong>
+                    </div>
+
+                    <div class="subject-progress-bar">
+                        <div class="subject-progress-fill progress-pink"
+                             style="width:55%">
+                        </div>
+                    </div>
+
+                    <a href="#" class="subject-action">
+                        <span>Explore Course</span>
+                        <span class="action-arrow">→</span>
+                    </a>
+
+                </div>
+
+                <!-- SUBJECT 6 -->
+                <div class="subject-card">
+
+                    <div class="subject-card-top">
+                        <div class="subject-icon subject-cyan">
+                            🗣️
+                        </div>
+
+                        <span class="subject-code">HU106</span>
+                    </div>
+
+                    <h3>Communication Skills</h3>
+
+                    <p class="subject-card-description">
+                        Improve professional communication, presentation,
+                        writing, vocabulary and interpersonal skills.
+                    </p>
+
+                    <div class="subject-meta">
+
+                        <div class="subject-meta-item">
+                            <span>Instructor</span>
+                            <span>Faculty Member</span>
+                        </div>
+
+                        <div class="subject-meta-item">
+                            <span>Modules</span>
+                            <span>4 Modules</span>
+                        </div>
+
+                    </div>
+
+                    <div class="subject-progress-header">
+                        <span>Course Progress</span>
+                        <strong>70%</strong>
+                    </div>
+
+                    <div class="subject-progress-bar">
+                        <div class="subject-progress-fill progress-cyan"
+                             style="width:70%">
+                        </div>
+                    </div>
+
+                    <a href="#" class="subject-action">
+                        <span>Explore Course</span>
+                        <span class="action-arrow">→</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- COURSE INFORMATION -->
+        <section class="course-info-panel">
+
+            <div class="course-info-heading">
+
+                <h2>Academic Information</h2>
+
+                <p>
+                    Important details about your learning
+                    and course structure.
+                </p>
+
+            </div>
+
+            <div class="course-info-grid">
+
+                <div class="course-info-item">
+                    <h4>📅 Academic Calendar</h4>
+                    <p>
+                        Follow your academic schedule, examination
+                        dates, holidays and semester activities.
+                    </p>
+                </div>
+
+                <div class="course-info-item">
+                    <h4>📖 Learning Resources</h4>
+                    <p>
+                        Access course materials, notes, reference
+                        books and subject learning resources.
+                    </p>
+                </div>
+
+                <div class="course-info-item">
+                    <h4>🎯 Learning Objectives</h4>
+                    <p>
+                        Develop subject knowledge, practical abilities,
+                        analytical thinking and essential skills.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- NOTICE -->
+        <section class="academic-notice">
+
+            <div class="academic-notice-icon">
+                📢
+            </div>
+
+            <div class="academic-notice-content">
+
+                <h3>Academic Reminder</h3>
+
+                <p>
+                    Regularly review your course materials, complete
+                    assignments on time and keep track of your
+                    academic progress throughout the semester.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="portal-footer">
+            © 2026 EduSphere Student Portal. Learn. Progress. Succeed.
+        </footer>
+
+    </main>
+
+</div>
+
+</body>
+</html>

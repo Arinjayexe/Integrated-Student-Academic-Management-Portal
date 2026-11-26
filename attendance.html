@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance | EduSphere</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<div class="portal-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-brand">
+            <div class="brand-icon">🎓</div>
+            <div>
+                <h2>EduSphere</h2>
+                <p>Student Portal</p>
+            </div>
+        </div>
+
+        <nav class="sidebar-nav">
+            <p class="nav-label">MAIN MENU</p>
+
+            <a href="index.html" class="nav-link">
+                <span>🏠</span> Dashboard
+            </a>
+
+            <a href="academics.html" class="nav-link">
+                <span>📚</span> Academics
+            </a>
+
+            <a href="timetable.html" class="nav-link">
+                <span>🗓️</span> Timetable
+            </a>
+
+            <a href="assignments.html" class="nav-link">
+                <span>📝</span> Assignments
+            </a>
+
+            <a href="attendance.html" class="nav-link active">
+                <span>📊</span> Attendance
+            </a>
+
+            <a href="results.html" class="nav-link">
+                <span>🏆</span> Results
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-help">
+                <div class="help-icon">💡</div>
+                <h4>Stay on Track!</h4>
+                <p>Regular attendance helps you achieve academic success.</p>
+            </div>
+
+            <div class="sidebar-footer">
+                <p>EduSphere © 2026</p>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Topbar -->
+        <header class="topbar">
+            <div class="topbar-left">
+                <p class="breadcrumb">Dashboard / Attendance</p>
+                <h1>Attendance Overview</h1>
+            </div>
+
+            <div class="topbar-right">
+                <button class="notification-btn" id="notificationBtn">
+                    🔔
+                </button>
+
+                <div class="profile-box">
+                    <div class="profile-avatar">S</div>
+                    <div class="profile-info">
+                        <h4>Student</h4>
+                        <p>First Year</p>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Welcome Section -->
+        <section class="attendance-hero">
+            <div class="attendance-hero-content">
+                <span class="attendance-hero-tag">ACADEMIC TRACKER</span>
+                <h2>Track Your Attendance</h2>
+                <p>
+                    Stay informed about your attendance, monitor subject-wise
+                    participation and maintain a consistent academic routine.
+                </p>
+            </div>
+
+            <div class="attendance-hero-icon">📊</div>
+        </section>
+
+        <!-- Attendance Summary -->
+        <section class="attendance-summary-grid">
+
+            <div class="attendance-summary-card">
+                <div class="attendance-summary-top">
+                    <div class="attendance-summary-icon attend-blue">
+                        📅
+                    </div>
+                    <span class="attendance-summary-label">
+                        Overall Attendance
+                    </span>
+                </div>
+
+                <h2>86%</h2>
+
+                <div class="attendance-progress">
+                    <div class="attendance-progress-fill fill-blue"
+                         style="width: 86%;">
+                    </div>
+                </div>
+
+                <p>Good attendance performance</p>
+            </div>
+
+            <div class="attendance-summary-card">
+                <div class="attendance-summary-top">
+                    <div class="attendance-summary-icon attend-green">
+                        ✅
+                    </div>
+                    <span class="attendance-summary-label">
+                        Classes Attended
+                    </span>
+                </div>
+
+                <h2>86</h2>
+                <p>Classes attended this semester</p>
+            </div>
+
+            <div class="attendance-summary-card">
+                <div class="attendance-summary-top">
+                    <div class="attendance-summary-icon attend-orange">
+                        ❌
+                    </div>
+                    <span class="attendance-summary-label">
+                        Classes Missed
+                    </span>
+                </div>
+
+                <h2>14</h2>
+                <p>Absences recorded this semester</p>
+            </div>
+
+            <div class="attendance-summary-card">
+                <div class="attendance-summary-top">
+                    <div class="attendance-summary-icon attend-purple">
+                        🎯
+                    </div>
+                    <span class="attendance-summary-label">
+                        Attendance Goal
+                    </span>
+                </div>
+
+                <h2>90%</h2>
+                <p>Target attendance percentage</p>
+            </div>
+
+        </section>
+
+        <!-- Subject Attendance -->
+        <section class="attendance-section">
+
+            <div class="attendance-section-header">
+                <div>
+                    <h2>Subject-wise Attendance</h2>
+                    <p>Attendance statistics for each subject</p>
+                </div>
+
+                <div class="attendance-semester-badge">
+                    📖 Semester 1
+                </div>
+            </div>
+
+            <div class="attendance-subject-list">
+
+                <!-- Subject 1 -->
+                <div class="attendance-subject-card">
+
+                    <div class="attendance-subject-info">
+                        <div class="attendance-subject-icon attend-blue">
+                            💻
+                        </div>
+
+                        <div>
+                            <h3>Programming Fundamentals</h3>
+                            <p>CS101</p>
+                        </div>
+                    </div>
+
+                    <div class="attendance-subject-data">
+                        <span>18 / 20 Classes</span>
+                        <strong>90%</strong>
+                    </div>
+
+                    <div class="attendance-progress">
+                        <div class="attendance-progress-fill fill-blue"
+                             style="width: 90%;">
+                        </div>
+                    </div>
+
+                    <span class="attendance-status-good">
+                        Excellent
+                    </span>
+
+                </div>
+
+                <!-- Subject 2 -->
+                <div class="attendance-subject-card">
+
+                    <div class="attendance-subject-info">
+                        <div class="attendance-subject-icon attend-purple">
+                            📐
+                        </div>
+
+                        <div>
+                            <h3>Engineering Mathematics</h3>
+                            <p>MA101</p>
+                        </div>
+                    </div>
+
+                    <div class="attendance-subject-data">
+                        <span>16 / 20 Classes</span>
+                        <strong>80%</strong>
+                    </div>
+
+                    <div class="attendance-progress">
+                        <div class="attendance-progress-fill fill-purple"
+                             style="width: 80%;">
+                        </div>
+                    </div>
+
+                    <span class="attendance-status-warning">
+                        Needs Improvement
+                    </span>
+
+                </div>
+
+                <!-- Subject 3 -->
+                <div class="attendance-subject-card">
+
+                    <div class="attendance-subject-info">
+                        <div class="attendance-subject-icon attend-orange">
+                            ⚡
+                        </div>
+
+                        <div>
+                            <h3>Electrical Engineering</h3>
+                            <p>EE101</p>
+                        </div>
+                    </div>
+
+                    <div class="attendance-subject-data">
+                        <span>17 / 20 Classes</span>
+                        <strong>85%</strong>
+                    </div>
+
+                    <div class="attendance-progress">
+                        <div class="attendance-progress-fill fill-orange"
+                             style="width: 85%;">
+                        </div>
+                    </div>
+
+                    <span class="attendance-status-good">
+                        Good
+                    </span>
+
+                </div>
+
+                <!-- Subject 4 -->
+                <div class="attendance-subject-card">
+
+                    <div class="attendance-subject-info">
+                        <div class="attendance-subject-icon attend-green">
+                            🔬
+                        </div>
+
+                        <div>
+                            <h3>Applied Physics</h3>
+                            <p>PH101</p>
+                        </div>
+                    </div>
+
+                    <div class="attendance-subject-data">
+                        <span>19 / 20 Classes</span>
+                        <strong>95%</strong>
+                    </div>
+
+                    <div class="attendance-progress">
+                        <div class="attendance-progress-fill fill-green"
+                             style="width: 95%;">
+                        </div>
+                    </div>
+
+                    <span class="attendance-status-good">
+                        Excellent
+                    </span>
+
+                </div>
+
+                <!-- Subject 5 -->
+                <div class="attendance-subject-card">
+
+                    <div class="attendance-subject-info">
+                        <div class="attendance-subject-icon attend-pink">
+                            🌐
+                        </div>
+
+                        <div>
+                            <h3>Web Development</h3>
+                            <p>WD101</p>
+                        </div>
+                    </div>
+
+                    <div class="attendance-subject-data">
+                        <span>15 / 18 Classes</span>
+                        <strong>83%</strong>
+                    </div>
+
+                    <div class="attendance-progress">
+                        <div class="attendance-progress-fill fill-pink"
+                             style="width: 83%;">
+                        </div>
+                    </div>
+
+                    <span class="attendance-status-good">
+                        Good
+                    </span>
+
+                </div>
+
+                <!-- Subject 6 -->
+                <div class="attendance-subject-card">
+
+                    <div class="attendance-subject-info">
+                        <div class="attendance-subject-icon attend-cyan">
+                            🗣️
+                        </div>
+
+                        <div>
+                            <h3>Communication Skills</h3>
+                            <p>CS102</p>
+                        </div>
+                    </div>
+
+                    <div class="attendance-subject-data">
+                        <span>17 / 20 Classes</span>
+                        <strong>85%</strong>
+                    </div>
+
+                    <div class="attendance-progress">
+                        <div class="attendance-progress-fill fill-cyan"
+                             style="width: 85%;">
+                        </div>
+                    </div>
+
+                    <span class="attendance-status-good">
+                        Good
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Attendance Information -->
+        <section class="attendance-information-grid">
+
+            <div class="attendance-info-card">
+                <div class="attendance-info-icon">📌</div>
+
+                <h3>Attendance Guidelines</h3>
+
+                <ul>
+                    <li>Maintain regular classroom attendance.</li>
+                    <li>Check your subject-wise attendance regularly.</li>
+                    <li>Inform your faculty about genuine absences.</li>
+                    <li>Plan your academic schedule responsibly.</li>
+                </ul>
+            </div>
+
+            <div class="attendance-info-card attendance-tip-card">
+                <div class="attendance-info-icon">💡</div>
+
+                <h3>Student Tip</h3>
+
+                <p>
+                    Consistent classroom participation can help you understand
+                    difficult topics, interact with faculty and stay prepared
+                    for examinations.
+                </p>
+
+                <div class="attendance-tip-highlight">
+                    <span>✨</span>
+                    <p>Consistency is the key to progress!</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <footer class="portal-footer">
+            <p>© 2026 EduSphere Student Portal</p>
+            <p>Learn. Progress. Succeed.</p>
+        </footer>
+
+    </main>
+
+</div>
+
+</body>
+</html>

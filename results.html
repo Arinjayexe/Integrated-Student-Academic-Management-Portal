@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Results | EduSphere</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<div class="portal-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <div class="brand-icon">🎓</div>
+            <div>
+                <h2>EduSphere</h2>
+                <p>Student Portal</p>
+            </div>
+        </div>
+
+        <nav class="sidebar-nav">
+            <p class="nav-label">MAIN MENU</p>
+
+            <a href="index.html" class="nav-link">
+                <span>🏠</span> Dashboard
+            </a>
+
+            <a href="academics.html" class="nav-link">
+                <span>📚</span> Academics
+            </a>
+
+            <a href="timetable.html" class="nav-link">
+                <span>🗓️</span> Timetable
+            </a>
+
+            <a href="assignments.html" class="nav-link">
+                <span>📝</span> Assignments
+            </a>
+
+            <a href="attendance.html" class="nav-link">
+                <span>📊</span> Attendance
+            </a>
+
+            <a href="results.html" class="nav-link active">
+                <span>🏆</span> Results
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-help">
+                <div class="help-icon">⭐</div>
+                <h4>Keep Improving!</h4>
+                <p>Every result is a new opportunity to learn and grow.</p>
+            </div>
+
+            <div class="sidebar-footer">
+                <p>EduSphere © 2026</p>
+            </div>
+        </div>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Topbar -->
+        <header class="topbar">
+
+            <div class="topbar-left">
+                <p class="breadcrumb">Dashboard / Results</p>
+                <h1>Academic Results</h1>
+            </div>
+
+            <div class="topbar-right">
+                <button class="notification-btn" id="notificationBtn">
+                    🔔
+                </button>
+
+                <div class="profile-box">
+                    <div class="profile-avatar">S</div>
+
+                    <div class="profile-info">
+                        <h4>Student</h4>
+                        <p>First Year</p>
+                    </div>
+                </div>
+            </div>
+
+        </header>
+
+        <!-- Results Hero -->
+        <section class="results-hero">
+
+            <div class="results-hero-content">
+                <span class="results-hero-tag">PERFORMANCE CENTER</span>
+
+                <h2>Your Academic Journey</h2>
+
+                <p>
+                    Review your academic performance, explore subject-wise
+                    scores and track your progress throughout the semester.
+                </p>
+
+                <div class="results-hero-meta">
+                    <span>📖 Semester 1</span>
+                    <span>🎓 Academic Year 2026–27</span>
+                </div>
+            </div>
+
+            <div class="results-hero-icon">
+                🏆
+            </div>
+
+        </section>
+
+        <!-- Performance Summary -->
+        <section class="results-summary-grid">
+
+            <div class="results-summary-card">
+                <div class="results-summary-top">
+                    <div class="results-summary-icon result-blue">📊</div>
+                    <span>Overall Percentage</span>
+                </div>
+
+                <h2>84.6%</h2>
+                <p>Based on current assessment</p>
+            </div>
+
+            <div class="results-summary-card">
+                <div class="results-summary-top">
+                    <div class="results-summary-icon result-green">⭐</div>
+                    <span>Current CGPA</span>
+                </div>
+
+                <h2>8.6</h2>
+                <p>Academic performance indicator</p>
+            </div>
+
+            <div class="results-summary-card">
+                <div class="results-summary-top">
+                    <div class="results-summary-icon result-purple">📚</div>
+                    <span>Subjects</span>
+                </div>
+
+                <h2>6</h2>
+                <p>Subjects in this semester</p>
+            </div>
+
+            <div class="results-summary-card">
+                <div class="results-summary-top">
+                    <div class="results-summary-icon result-orange">🏅</div>
+                    <span>Performance Grade</span>
+                </div>
+
+                <h2>A</h2>
+                <p>Based on sample performance</p>
+            </div>
+
+        </section>
+
+        <!-- Subject Results -->
+        <section class="results-section">
+
+            <div class="results-section-header">
+                <div>
+                    <h2>Subject-wise Results</h2>
+                    <p>View marks and performance in each subject</p>
+                </div>
+
+                <span class="results-semester-badge">
+                    Semester 1
+                </span>
+            </div>
+
+            <div class="results-table-wrapper">
+
+                <table class="results-table">
+
+                    <thead>
+                        <tr>
+                            <th>Subject</th>
+                            <th>Subject Code</th>
+                            <th>Max Marks</th>
+                            <th>Obtained</th>
+                            <th>Percentage</th>
+                            <th>Grade</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>
+                                <div class="result-subject-name">
+                                    <span class="result-table-icon result-blue">💻</span>
+                                    Programming Fundamentals
+                                </div>
+                            </td>
+                            <td>CS101</td>
+                            <td>100</td>
+                            <td><strong>88</strong></td>
+                            <td>88%</td>
+                            <td><span class="grade-badge grade-a">A</span></td>
+                            <td><span class="result-pass">Passed</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <div class="result-subject-name">
+                                    <span class="result-table-icon result-purple">📐</span>
+                                    Engineering Mathematics
+                                </div>
+                            </td>
+                            <td>MA101</td>
+                            <td>100</td>
+                            <td><strong>79</strong></td>
+                            <td>79%</td>
+                            <td><span class="grade-badge grade-b">B+</span></td>
+                            <td><span class="result-pass">Passed</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <div class="result-subject-name">
+                                    <span class="result-table-icon result-orange">⚡</span>
+                                    Electrical Engineering
+                                </div>
+                            </td>
+                            <td>EE101</td>
+                            <td>100</td>
+                            <td><strong>85</strong></td>
+                            <td>85%</td>
+                            <td><span class="grade-badge grade-a">A</span></td>
+                            <td><span class="result-pass">Passed</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <div class="result-subject-name">
+                                    <span class="result-table-icon result-green">🔬</span>
+                                    Applied Physics
+                                </div>
+                            </td>
+                            <td>PH101</td>
+                            <td>100</td>
+                            <td><strong>91</strong></td>
+                            <td>91%</td>
+                            <td><span class="grade-badge grade-a">A+</span></td>
+                            <td><span class="result-pass">Passed</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <div class="result-subject-name">
+                                    <span class="result-table-icon result-pink">🌐</span>
+                                    Web Development
+                                </div>
+                            </td>
+                            <td>WD101</td>
+                            <td>100</td>
+                            <td><strong>86</strong></td>
+                            <td>86%</td>
+                            <td><span class="grade-badge grade-a">A</span></td>
+                            <td><span class="result-pass">Passed</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <div class="result-subject-name">
+                                    <span class="result-table-icon result-cyan">🗣️</span>
+                                    Communication Skills
+                                </div>
+                            </td>
+                            <td>CS102</td>
+                            <td>100</td>
+                            <td><strong>79</strong></td>
+                            <td>79%</td>
+                            <td><span class="grade-badge grade-b">B+</span></td>
+                            <td><span class="result-pass">Passed</span></td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <!-- Performance Insights -->
+        <section class="results-insights-grid">
+
+            <div class="results-insight-card">
+
+                <div class="results-insight-heading">
+                    <div>
+                        <h2>Performance Insights</h2>
+                        <p>Your subject-wise performance overview</p>
+                    </div>
+
+                    <span class="insight-icon">📈</span>
+                </div>
+
+                <div class="performance-item">
+                    <div class="performance-item-info">
+                        <span>Applied Physics</span>
+                        <strong>91%</strong>
+                    </div>
+
+                    <div class="performance-track">
+                        <div class="performance-fill performance-green"
+                             style="width: 91%;">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="performance-item">
+                    <div class="performance-item-info">
+                        <span>Programming Fundamentals</span>
+                        <strong>88%</strong>
+                    </div>
+
+                    <div class="performance-track">
+                        <div class="performance-fill performance-blue"
+                             style="width: 88%;">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="performance-item">
+                    <div class="performance-item-info">
+                        <span>Web Development</span>
+                        <strong>86%</strong>
+                    </div>
+
+                    <div class="performance-track">
+                        <div class="performance-fill performance-purple"
+                             style="width: 86%;">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="performance-item">
+                    <div class="performance-item-info">
+                        <span>Electrical Engineering</span>
+                        <strong>85%</strong>
+                    </div>
+
+                    <div class="performance-track">
+                        <div class="performance-fill performance-orange"
+                             style="width: 85%;">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="performance-item">
+                    <div class="performance-item-info">
+                        <span>Mathematics</span>
+                        <strong>79%</strong>
+                    </div>
+
+                    <div class="performance-track">
+                        <div class="performance-fill performance-pink"
+                             style="width: 79%;">
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="results-insight-card result-grade-card">
+
+                <div class="results-insight-heading">
+                    <div>
+                        <h2>Grade Scale</h2>
+                        <p>Understanding your grades</p>
+                    </div>
+
+                    <span class="insight-icon">🎯</span>
+                </div>
+
+                <div class="grade-scale-list">
+
+                    <div class="grade-scale-item">
+                        <span class="grade-badge grade-a">A+</span>
+                        <p>90–100%</p>
+                        <strong>Outstanding</strong>
+                    </div>
+
+                    <div class="grade-scale-item">
+                        <span class="grade-badge grade-a">A</span>
+                        <p>80–89%</p>
+                        <strong>Excellent</strong>
+                    </div>
+
+                    <div class="grade-scale-item">
+                        <span class="grade-badge grade-b">B+</span>
+                        <p>70–79%</p>
+                        <strong>Very Good</strong>
+                    </div>
+
+                    <div class="grade-scale-item">
+                        <span class="grade-badge grade-c">B</span>
+                        <p>60–69%</p>
+                        <strong>Good</strong>
+                    </div>
+
+                    <div class="grade-scale-item">
+                        <span class="grade-badge grade-d">C</span>
+                        <p>50–59%</p>
+                        <strong>Average</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Achievement Notice -->
+        <section class="results-achievement">
+
+            <div class="achievement-icon">🌟</div>
+
+            <div>
+                <h3>Every Step Counts!</h3>
+
+                <p>
+                    Your academic results represent your learning journey.
+                    Celebrate your progress, identify areas for improvement
+                    and keep working towards your goals.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <footer class="portal-footer">
+            <p>© 2026 EduSphere Student Portal</p>
+            <p>Learn. Progress. Succeed.</p>
+        </footer>
+
+    </main>
+
+</div>
+
+</body>
+</html>
